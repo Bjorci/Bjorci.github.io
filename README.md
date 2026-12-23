@@ -54,6 +54,5 @@ record. The email (MX) records at Bluehost are unrelated to the site and must be
 
 ## Things still to fill in
 
-Search the source for `[` placeholders and `TODO` comments: abstracts, plain-language summaries,
-exact dates for some news items, talk dates, supervision counts, the Google Scholar / RePEc /
-LinkedIn / ORCID links (also add them to `sameAs` in `_includes/head.html`).
+Three news items still carry a date `TODO` (line 3 each): `news/2026-jie-published.qmd`,
+`news/2026-scale-wp.qmd`, `news/jpe-revise-resubmit.qmd`.
